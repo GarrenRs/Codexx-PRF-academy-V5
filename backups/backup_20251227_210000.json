@@ -1,0 +1,186 @@
+{
+  "name": "Demo Portfolio - Codexx",
+  "title": "Web Developer & Designer",
+  "description": "Experience the power of Codexx Portfolio Platform with this interactive demo",
+  "photo": "static/assets/profile-placeholder.svg",
+  "about": "Welcome to the Codexx Portfolio Platform! This is a live demo showcasing all the features available in our professional portfolio management system. Feel free to explore and customize this demo to see how your portfolio would look.",
+  "skills": [
+    {
+      "name": "Web Development",
+      "level": 90
+    },
+    {
+      "name": "UI/UX Design",
+      "level": 85
+    },
+    {
+      "name": "JavaScript",
+      "level": 88
+    },
+    {
+      "name": "React.js",
+      "level": 85
+    },
+    {
+      "name": "Python",
+      "level": 80
+    }
+  ],
+  "projects": [],
+  "contact": {
+    "email": "demo@codexx.com",
+    "phone": "+1 234 567 8900",
+    "location": "San Francisco, CA"
+  },
+  "social": {},
+  "messages": [],
+  "visitors": {
+    "total": 17,
+    "today": [
+      {
+        "ip": "105.235.129.58, 10.82.3.62",
+        "timestamp": "2025-12-27 20:03:22",
+        "date": "2025-12-27"
+      },
+      {
+        "ip": "105.235.129.58, 10.82.3.62",
+        "timestamp": "2025-12-27 20:03:26",
+        "date": "2025-12-27"
+      },
+      {
+        "ip": "127.0.0.1",
+        "timestamp": "2025-12-27 20:03:51",
+        "date": "2025-12-27"
+      },
+      {
+        "ip": "105.235.129.58, 10.82.9.169",
+        "timestamp": "2025-12-27 20:04:06",
+        "date": "2025-12-27"
+      },
+      {
+        "ip": "105.235.129.58, 10.82.10.64",
+        "timestamp": "2025-12-27 20:04:23",
+        "date": "2025-12-27"
+      },
+      {
+        "ip": "105.235.129.58, 10.82.5.28",
+        "timestamp": "2025-12-27 20:10:50",
+        "date": "2025-12-27"
+      },
+      {
+        "ip": "105.235.129.58, 10.83.2.115",
+        "timestamp": "2025-12-27 20:32:56",
+        "date": "2025-12-27"
+      },
+      {
+        "ip": "105.235.129.58, 10.83.0.252",
+        "timestamp": "2025-12-27 20:33:08",
+        "date": "2025-12-27"
+      },
+      {
+        "ip": "105.235.129.58, 10.83.11.89",
+        "timestamp": "2025-12-27 20:44:16",
+        "date": "2025-12-27"
+      },
+      {
+        "ip": "105.235.129.58, 10.83.2.115",
+        "timestamp": "2025-12-27 20:44:34",
+        "date": "2025-12-27"
+      },
+      {
+        "ip": "105.235.129.58, 10.83.0.252",
+        "timestamp": "2025-12-27 20:45:20",
+        "date": "2025-12-27"
+      },
+      {
+        "ip": "105.235.129.58, 10.83.2.115",
+        "timestamp": "2025-12-27 20:45:35",
+        "date": "2025-12-27"
+      },
+      {
+        "ip": "105.235.129.58, 10.83.6.240",
+        "timestamp": "2025-12-27 20:49:12",
+        "date": "2025-12-27"
+      },
+      {
+        "ip": "105.235.129.58, 10.83.5.121",
+        "timestamp": "2025-12-27 20:49:16",
+        "date": "2025-12-27"
+      },
+      {
+        "ip": "105.235.129.58, 10.83.2.115",
+        "timestamp": "2025-12-27 20:49:50",
+        "date": "2025-12-27"
+      },
+      {
+        "ip": "105.235.129.58, 10.83.8.244",
+        "timestamp": "2025-12-27 20:49:58",
+        "date": "2025-12-27"
+      },
+      {
+        "ip": "105.235.129.58, 10.83.8.244",
+        "timestamp": "2025-12-27 20:58:37",
+        "date": "2025-12-27"
+      }
+    ],
+    "unique_ips": [
+      "105.235.129.58, 10.83.11.89",
+      "105.235.129.58, 10.83.6.240",
+      "105.235.129.58, 10.83.0.252",
+      "105.235.129.58, 10.83.5.121",
+      "105.235.129.58, 10.83.2.115",
+      "105.235.129.58, 10.83.8.244",
+      "105.235.129.58, 10.82.9.169",
+      "105.235.129.58, 10.82.10.64",
+      "127.0.0.1",
+      "105.235.129.58, 10.82.3.62",
+      "105.235.129.58, 10.82.5.28"
+    ]
+  },
+  "settings": {
+    "theme": "modern-dark"
+  },
+  "clients": [],
+  "users": [
+    {
+      "id": 1,
+      "username": "Codexx",
+      "password_hash": "scrypt:32768:8:1$CNH2Wo83qgia8lNh$97983528a0fb0e77968961ba75c13dfa5dd2a4a01682d354a780391a3ab3190350a8f9d4d411b59a8b875d24236f49183cab66d6f8a7eeea33f14f7842043b25",
+      "email": "nga1jepzj@tiksofi.uk",
+      "role": "user",
+      "is_demo": false,
+      "created_at": "2025-12-27 20:47:23"
+    },
+    {
+      "id": 2,
+      "username": "Raeson",
+      "password_hash": "scrypt:32768:8:1$XxCy6ZmBqbW2reDV$9a387ebd989a57c8fd3a7bd8db6e82b69c3d03321be3cf9aeb31e942207bec69b9ee5087275801993ae12381a40ffd5576ea4dd22c894022c7ee65ead29620de",
+      "email": "raesonrs@gmail.com",
+      "role": "user",
+      "is_demo": true,
+      "created_at": "2025-12-27 20:50:46"
+    }
+  ],
+  "portfolios": {
+    "Codexx": {
+      "name": "Codexx",
+      "title": "Web Developer & Designer",
+      "description": "Welcome to my professional portfolio.",
+      "skills": [],
+      "projects": [],
+      "settings": {
+        "theme": "luxury-gold"
+      }
+    },
+    "Raeson": {
+      "name": "Raeson",
+      "title": "Web Developer & Designer",
+      "description": "Welcome to my professional portfolio.",
+      "skills": [],
+      "projects": [],
+      "settings": {
+        "theme": "luxury-gold"
+      }
+    }
+  }
+}
